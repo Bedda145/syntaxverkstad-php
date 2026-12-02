@@ -6,7 +6,7 @@ $fel = "";
 if (isset($_POST["anvandare"])) {
     if ($_POST["anvandare"] === "demo" && $_POST["losenord"] === "1234") {
         $_SESSION["anvandare"] = "demo";
-        header("Location: skyddad.php");
+        header("Location: anteckningar.php");
         exit;
     } else {
         $fel = "Fel användarnamn eller lösenord.";
